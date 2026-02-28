@@ -16,3 +16,7 @@ Admin can log in , add , view , update , delete and search student record using 
 . MySQl
 . Git & GitHub
 . Java Swing for GUI
+
+# How To Run
+Whene Compile the code then the code excute and give output in console and ask for GUI or Console . 
+The admin name = admin , password = admin123
